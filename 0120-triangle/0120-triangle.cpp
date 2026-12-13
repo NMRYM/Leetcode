@@ -3,22 +3,23 @@ public:
 #define triangle a
     int minimumTotal(vector<vector<int>>& triangle) {
         int n = triangle.size();
-        vector<vector<int>> dp(n, vector<int>(n,0));
+        vector<int> curr(n,0), front(n,0);
 
         for(int i = n -1; i>=0 ;i--){
             for(int j = i ; j>=0 ; j--){
                 if(i == n-1){
-                    dp[i][j] = triangle[i][j];
+                    curr[j] = a[i][j];
                     continue;
                 }
 
-                int d = a[i][j] +dp[i+1][j];
-                int dg = a[i][j] + dp[i+1][j+1];
+                int d = a[i][j] +front[j];
+                int dg = a[i][j] + front[j+1];
 
-                dp[i][j] = min(d,dg);
+                curr[j] = min(d,dg);
             }
+            front =curr;
         }
 
-        return dp[0][0];
+        return front[0];
     }
 };
