@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/NMRYM/Leetcode/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/NMRYM/Leetcode/tree/master/0062-unique-paths) |
 | [0258-add-digits](https://github.com/NMRYM/Leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/NMRYM/Leetcode/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/NMRYM/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1927-sum-game](https://github.com/NMRYM/Leetcode/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NMRYM/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/NMRYM/Leetcode/tree/master/0319-bulb-switcher) |
 | [4062-transform-array-using-pair-operations](https://github.com/NMRYM/Leetcode/tree/master/4062-transform-array-using-pair-operations) |
 ## Quicksort
 |  |
